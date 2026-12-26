@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kivaroa | Smart Shopping, Better Living</title></title>
+
+    <!-- Font Awesome icons -->
+     <link rel="icon" href="./kivaroa logo_1.png">
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <a href="#" class="logo">
+            <img src="kivaroa logo_1.png" alt="Logo" width="26" class="logo_1"> 
+            Kivaroa
+        </a>
+        <!-- Search Bar -->
+        <div class="search-box">
+          <input type="text" id="search-input" placeholder="Search products...">
+          <button id="search-btn">🔍</button>
+        </div>
+
+        <div class="nav-links">
+            <a href="#"><i class="fa-solid fa-house"></i> Home</a>
+            <a href="#products"><i class="fa-solid fa-box-open"></i> Products</a>
+            <a href="#about"><i class="fa-solid fa-circle-info"></i> About</a>
+            <a href="#contact"><i class="fa-solid fa-phone"></i> Contact</a>
+            <a href="#" id="cart-toggle"><i class="fa-solid fa-cart-shopping"></i> Cart <span class="cart-count" id="cart-count">0</span></a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <span class="hero-tag">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                New Collection 2026
+            </span>
+
+            <h1>Discover Your <span>Style</span></h1>
+
+            <p>
+                Shop the latest trends and find products
+                you'll love.
+            </p>
+            <p><i>Smart Shopping. Better Living.</i></p>
+
+            <a href="#products" class="main-btn">
+                Shop Now <i class="fa-solid fa-arrow-right"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <div class="section-heading">
+            <span>SHOP BY CATEGORY</span>
+            <h2>Find What You Love</h2>
+            <p>Explore our most popular categories.</p>
+        </div>
+
+        <div class="category-grid">
+            <article class="category-card">
+                <img src="mens fashion.jpg"
+                     alt="Men's Fashion">
+                <div class="card-overlay">
+                    <i class="fa-solid fa-shirt"></i>
+                    <h3>Men's Fashion</h3>
+                    <p>Trendy everyday styles</p>
+                </div>
+            </article>
+
+            <article class="category-card">
+                <img src="women's fashion.avif"
+                     alt="Women's Fashion">
+                <div class="card-overlay">
+                    <i class="fa-solid fa-person-dress"></i>
+                    <h3>Women's Fashion</h3>
+                    <p>Fresh looks & trends</p>
+                </div>
+            </article>
+
+            <article class="category-card">
+                <img src="electronics.jpeg"
+                     alt="Electronics">
+                <div class="card-overlay">
+                    <i class="fa-solid fa-laptop"></i>
+                    <h3>Electronics</h3>
+                    <p>Smart tech for you</p>
+                </div>
+            </article>
+
+            <article class="category-card">
+                <img src="Accessories.jpg"
+                     alt="Accessories">
+                <div class="card-overlay">
+                    <i class="fa-solid fa-gem"></i>
+                    <h3>Accessories</h3>
+                    <p>Complete your look</p>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section class="products" id="products">
+        <div class="section-heading">
+            <span>OUR COLLECTION</span>
+            <h2>Featured Products</h2>
+            <p>Some customer favourites picked just for you.</p>
+        </div>
+
+        <div class="product-grid">
+
+            <article class="product-card">
+                <div class="product-image">
+                    <span class="badge">BESTSELLER</span>
+                    <button class="wishlist"><i class="fa-regular fa-heart"></i></button>
+                    <img src="classic t shirt.jpg"
+                         alt="Classic T-Shirt">
+                </div>
+                <div class="product-info">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <h3>Classic T-Shirt</h3>
+                    <p class="price">₹599</p>
+                    <button class="cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <div class="product-image">
+                    <span class="badge sale">SALE</span>
+                    <button class="wishlist"><i class="fa-regular fa-heart"></i></button>
+                    <img src="sneakers.jpg"
+                         alt="Casual Sneakers">
+                </div>
+                <div class="product-info">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+                    <h3>Casual Sneakers</h3>
+                    <p class="price">₹1,499</p>
+                    <button class="cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <div class="product-image">
+                    <button class="wishlist"><i class="fa-regular fa-heart"></i></button>
+                    <img src="smart watch.avif"
+                         alt="Smart Watch">
+                </div>
+                <div class="product-info">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <h3>Smart Watch</h3>
+                    <p class="price">₹2,999</p>
+                    <button class="cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <div class="product-image">
+                    <span class="badge new">NEW</span>
+                    <button class="wishlist"><i class="fa-regular fa-heart"></i></button>
+                    <img src="lether.webp"
+                         alt="Leather Backpack">
+                </div>
+                <div class="product-info">
+                    <div class="rating">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-regular fa-star"></i>
+                    </div>
+                    <h3>Leather Backpack</h3>
+                    <p class="price">₹1,299</p>
+                    <button class="cart-btn">
+                        <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Offer -->
+    <section class="offer">
+        <div>
+            <span class="offer-label">
+                <i class="fa-solid fa-fire"></i> LIMITED TIME OFFER
+            </span>
+            <h2>Special Offer — Up to <strong>30% OFF</strong></h2>
+            <p>Grab your favourite products before the offer disappears.</p>
+            <a href="#products" class="offer-btn">
+                Shop Deals <i class="fa-solid fa-bolt"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- Benefits -->
+    <section class="benefits" id="about">
+        <div class="section-heading">
+            <span>WHY KIVAROA?</span>
+            <h2>Shopping Made Easy</h2>
+            <p>Everything you need for a smooth shopping experience.</p>
+        </div>
+
+        <div class="benefit-grid">
+            <article>
+                <div class="benefit-icon"><i class="fa-solid fa-truck-fast"></i></div>
+                <h3>Fast Delivery</h3>
+                <p>Get your products delivered quickly to your doorstep.</p>
+            </article>
+
+            <article>
+                <div class="benefit-icon"><i class="fa-solid fa-medal"></i></div>
+                <h3>Quality Products</h3>
+                <p>We offer high-quality products carefully selected for you.</p>
+            </article>
+
+            <article>
+                <div class="benefit-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <h3>Secure Payment</h3>
+                <p>Your payments are safe and secure with trusted methods.</p>
+            </article>
+
+            <article>
+                <div class="benefit-icon"><i class="fa-solid fa-headset"></i></div>
+                <h3>24/7 Customer Support</h3>
+                <p>Our support team is always available to help you.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="newsletter-icon">
+            <i class="fa-regular fa-envelope"></i>
+        </div>
+        <h2>Stay Updated</h2>
+        <p>Subscribe to get new arrivals, offers and style inspiration.</p>
+
+        <form id="newsletter-form">
+            <input type="email" id="newsletter-email" placeholder="Enter your email" required>
+            <button type="submit">
+                Subscribe <i class="fa-solid fa-paper-plane"></i>
+            </button>
+        </form>
+        <p id="newsletter-msg" class="newsletter-msg"></p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-grid">
+            <div>
+                <a href="#" class="footer-logo">
+                     <img src="kivaroa logo_1.png" alt="Logo" width="26" class="logo_1">  Kivaroa
+                </a>
+                <p><b>Smart Shopping. Better Living. Happier you</b></p>
+
+                <div class="socials">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#"><i class="fa-solid fa-angle-right"></i> Home</a></li>
+                    <li><a href="#products"><i class="fa-solid fa-angle-right"></i> Products</a></li>
+                    <li><a href="#about"><i class="fa-solid fa-angle-right"></i> About</a></li>
+                    <li><a href="#contact"><i class="fa-solid fa-angle-right"></i> Contact</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h3>Contact</h3>
+                <p><i class="fa-solid fa-envelope"></i> support@shopease.com</p>
+                <p><i class="fa-solid fa-phone"></i> +91 98765 43210</p>
+                <p><i class="fa-solid fa-location-dot"></i> India</p>
+            </div>
+        </div>
+
+        <div class="copyright">
+            <p>© 2026 Kivaroa. Made with <i class="fa-solid fa-heart"></i> for shoppers.</p>
+        </div>
+    </footer>
+    <!-- Cart Drawer -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-drawer" id="cart-drawer">
+        <div class="cart-drawer-head">
+            <h3><i class="fa-solid fa-cart-shopping"></i> Your Cart</h3>
+            <button id="cart-close" aria-label="Close cart">✕</button>
+        </div>
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-drawer-foot">
+            <div class="cart-total-row">
+                <span>Total</span>
+                <span id="cart-total">₹0</span>
+            </div>
+            <button class="main-btn cart-checkout" id="cart-checkout">Checkout <i class="fa-solid fa-arrow-right"></i></button>
+        </div>
+    </aside>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
